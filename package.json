@@ -1,0 +1,16 @@
+{
+  "name": "travel-guide",
+  "version": "1.0.0",
+  "description": "Travel Guide Application with React frontend and Node.js backend",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install",
+    "start": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm start\"",
+    "install-frontend": "cd frontend && npm install",
+    "install-backend": "cd backend && npm install",
+    "frontend": "cd frontend && npm start",
+    "backend": "cd backend && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.0.1"
+  }
+}
